@@ -1,0 +1,9 @@
+# ห้ามอัปโหลดคีย์ ฐานข้อมูลสาธิต และไฟล์ทดสอบขึ้น Vercel
+.env*
+!.env.example
+.data
+.next
+node_modules
+tests
+coverage
+*.tsbuildinfo
